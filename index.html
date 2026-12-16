@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Programa Trilhas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <div class="fundo-estrelas" aria-hidden="true">
+    <svg class="estrela e1" viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+    <svg class="estrela e2" viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+    <svg class="estrela e3" viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+    <svg class="estrela e4" viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+    <svg class="estrela e5" viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+    <svg class="estrela e6" viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+  </div>
+
+  <main class="container">
+    <header class="perfil">
+      <div class="avatar-wrapper">
+        <svg class="gorro-natal" viewBox="0 0 120 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22 65 C 26 22, 68 8, 96 34 C 103 40, 106 49, 104 56 C 95 52, 86 45, 76 46 C 58 48, 38 56, 22 65 Z" fill="#E63946"/>
+          <path d="M76 46 C 86 45, 95 52, 104 56 C 106 49, 103 40, 96 34 C 92 42, 85 45, 76 46 Z" fill="#C1121F"/>
+          <circle cx="105" cy="57" r="10" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1.5"/>
+          <rect x="14" y="56" width="76" height="17" rx="8.5" transform="rotate(-11 14 56)" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1.5"/>
+        </svg>
+
+        <img src="imagem/foto.jpeg" alt="foto de perfil de Daniel" class="foto-placeholder">
+      </div>
+
+      <h1>Daniel</h1>
+      <p class="subtitulo">Desenvolvedor Front-end no Programa Trilhas</p>
+    </header>
+
+    <nav id="menu-principal" class="menu-botoes">
+      <button class="btn-link" onclick="abrirSecao('sobre')">Sobre mim</button>
+      <button class="btn-link" onclick="abrirSecao('projetos')">Veja meus projetos</button>
+      <button class="btn-link" onclick="abrirSecao('certificados')">Acesse os meus certificados</button>
+    </nav>
+
+    <section id="sobre" class="conteudo-secao oculto">
+      <h2>Sobre mim</h2>
+      <p>
+        Olá! Meu nome é Daniel,moro em Saõ Luis e estudo no COLUN(Colégio Universitário).
+                Atualmente ,faço parte do projeto Trilhas Inova,onde estou focando no aprendizado de front-end para construir a interface e o visual com o qual os usuários interagem.
+      </p>
+      <button class="btn-voltar" onclick="voltarInicio()">← Voltar</button>
+    </section>
+
+    <section id="projetos" class="conteudo-secao oculto">
+      <h2>Meus Projetos</h2>
+      <div class="lista-projetos">
+        <div class="card-projeto">
+          <h3>Projeto 1</h3>
+          <p>Calculadora.</p>
+          <a href="https://danielmaxfer-coder.github.io/calculadora/" target="_blank" rel="noopener noreferrer" class="link-projeto">Ver projeto →</a>
+        </div>
+
+        <div class="card-projeto">
+          <h3>Projeto 2</h3>
+          <p>Jogo da memoria.</p>
+          <a href="https://danielmaxfer-coder.github.io/jogo-da-memoria" target="_blank" rel="noopener noreferrer" class="link-projeto">Ver projeto →</a>
+        </div>
+
+        <div class="card-projeto">
+          <h3>Projeto 3</h3>
+          <p>Herói em chamas.</p>
+          <a href="https://danielmaxfer-coder.github.io/heroi-em-chamas/" target="_blank" rel="noopener noreferrer" class="link-projeto">Ver projeto →</a>
+        </div>
+      </div>
+        <div class="card-projeto">
+          <h3>Próximos Projetos</h3>
+          <p>Novos projetos em desenvolvimento serão adicionados em breve.</p>
+        </div>
+      </div>
+      <button class="btn-voltar" onclick="voltarInicio()">← Voltar</button>
+    </section>
+
+    <section id="certificados" class="conteudo-secao oculto">
+      <h2>Meus Certificados</h2>
+      <p class="aviso-vazio">Ainda não possuídos</p>
+      <button class="btn-voltar" onclick="voltarInicio()">← Voltar</button>
+    </section>
+
+    <footer class="rodape">
+      <p>Feito por Daniel</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

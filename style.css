@@ -1,0 +1,257 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: #222;
+  position: relative;
+  overflow-x: hidden;
+  
+  background: 
+    radial-gradient(circle at 12% 85%, rgba(255, 166, 77, 0.45), transparent 48%),
+    radial-gradient(circle at 88% 15%, rgba(255, 214, 70, 0.55), transparent 48%),
+    #ffffff;
+}
+
+
+.fundo-estrelas {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.estrela {
+  position: absolute;
+  filter: blur(6px);
+  opacity: 0.65;
+}
+
+.e1 {
+  width: 75px;
+  top: 10%;
+  left: 14%;
+  fill: #ffbe3b;
+  transform: rotate(-15deg);
+}
+
+.e2 {
+  width: 95px;
+  top: 16%;
+  right: 12%;
+  fill: #ff9f43;
+  transform: rotate(20deg);
+}
+
+.e3 {
+  width: 55px;
+  top: 48%;
+  left: 8%;
+  fill: #ffd166;
+  transform: rotate(10deg);
+}
+
+.e4 {
+  width: 80px;
+  bottom: 18%;
+  right: 14%;
+  fill: #ffaa4c;
+  transform: rotate(-22deg);
+}
+
+.e5 {
+  width: 60px;
+  bottom: 12%;
+  left: 20%;
+  fill: #ffc947;
+  transform: rotate(15deg);
+}
+
+.e6 {
+  width: 45px;
+  top: 34%;
+  right: 22%;
+  fill: #ff8c42;
+  filter: blur(5px);
+}
+
+
+.container {
+  width: 100%;
+  max-width: 430px;
+  text-align: center;
+  padding: 30px 20px;
+  position: relative;
+  z-index: 1;
+}
+
+
+.avatar-wrapper {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  margin: 14px auto 16px auto;
+}
+
+.foto-placeholder {
+  width: 100px;
+  height: 100px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 179, 71, 0.45);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  object-fit: cover;
+  display: block;
+}
+
+.gorro-natal {
+  position: absolute;
+  top: -34px;
+  left: -8px;
+  width: 112px;
+  height: auto;
+  z-index: 2;
+  pointer-events: none;
+  filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.12));
+}
+
+.perfil h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #1a1a1a;
+}
+
+.subtitulo {
+  font-size: 0.88rem;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+
+.menu-botoes {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.btn-link {
+  width: 100%;
+  padding: 15px 22px;
+  background-color: #ffffff;
+  border: 1.5px solid #ffd29d;
+  border-radius: 50px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #222;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(230, 138, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-link:hover {
+  background-color: #fff8ef;
+  border-color: #ff9f43;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(230, 138, 0, 0.18);
+}
+
+
+.conteudo-secao {
+  background-color: #ffffff;
+  border: 1.5px solid #ffd29d;
+  border-radius: 24px;
+  padding: 24px 20px;
+  box-shadow: 0 6px 18px rgba(230, 138, 0, 0.1);
+  animation: aparecer 0.25s ease;
+}
+
+.conteudo-secao h2 {
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+  color: #cc6600;
+}
+
+.conteudo-secao p {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: #333;
+}
+
+.aviso-vazio {
+  padding: 22px 0;
+  font-style: italic;
+  color: #666;
+}
+
+.lista-projetos {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.card-projeto {
+  background-color: #fffaf3;
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: 1px solid #ffe0b8;
+}
+
+.card-projeto h3 {
+  font-size: 0.92rem;
+  margin-bottom: 4px;
+  color: #222;
+}
+
+.card-projeto p {
+  font-size: 0.82rem;
+  color: #555;
+}
+
+.btn-voltar {
+  margin-top: 20px;
+  padding: 10px 24px;
+  background-color: #fff4e6;
+  border: 1.5px solid #ffbe76;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: #b35900;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn-voltar:hover {
+  background-color: #ffe8cc;
+  transform: translateY(-1px);
+}
+
+.oculto {
+  display: none;
+}
+
+
+.rodape {
+  margin-top: 34px;
+}
+
+.rodape p {
+  font-size: 0.78rem;
+  color: #555;
+  font-weight: 500;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
